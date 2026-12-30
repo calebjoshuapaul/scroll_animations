@@ -4,7 +4,7 @@ Welcome to my Scroll Animation Web App! This project showcases various scroll-ba
 
 ## Live Preview
 
-Check out the live preview of the web app [here](https://calebjoshua.me/scroll_animations/).
+Check out the live preview of the web app [here](https://calebjoshuapaul.github.io/scroll_animations/).
 (Animations work only on chromium browsers as of now.)
 
 ## Features
